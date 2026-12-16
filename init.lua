@@ -2,7 +2,7 @@
 
 minetest.register_node("medieval_details:crate", {
     description = "Wooden Storage Crate",
-    tiles = {"crate.png"},
+    tiles = {"crate4.png"},
     groups = {choppy = 2, oddly_breakable_by_hand = 3, wood = 1},
     sounds = default.node_sound_wood_defaults(),
     paramtype2 = "facedir",
